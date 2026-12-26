@@ -9,7 +9,7 @@
 
 - 💻 I’m currently learning **Artificial Intelligence & Machine Learning**.
 - 👯 I’m looking to collaborate with other Software Developers.
-- 🥅 2025 Goals: Learn more about **AI and Machine Learning**.
+- 🥅 2027 Goals: Learn more about **Pattern recognition & Mental Models**.
 - ⚡ Hobbies: I Love to Play **Football** and **Chess**.
 
 
